@@ -1,4 +1,4 @@
-#🎥 YouTube Homepage Clone
+# 🎥 YouTube Homepage Clone
 
 A front-end recreation of the YouTube homepage built with **HTML5** and **CSS3** as a quick project to refine and reinforce core frontend development skills.
 
